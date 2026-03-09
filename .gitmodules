@@ -1,0 +1,3 @@
+[submodule "target_repo"]
+	path = target_repo
+	url = https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x.git
