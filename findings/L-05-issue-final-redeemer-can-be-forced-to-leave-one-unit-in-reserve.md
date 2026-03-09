@@ -6,7 +6,7 @@
 Applying the final reserve-boundary check at the last unit will cause one unit of dust for final redeemers, as the last withdrawal cannot take pool cash fully to zero.
 
 ## Root Cause
-Reserve boundary math, including `cash_reserve.ceil()`, leaves one minimal unit behind when the pool is nearly fully redeemed.
+In [reserve.move#L312-L314](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/reserve.move#L312-L314), `cash_reserve.ceil()` is applied at the final reserve boundary, which leaves one minimal unit behind when the pool is nearly fully redeemed.
 
 ## Internal Pre-conditions
 1. A reserve is close to being completely redeemed.

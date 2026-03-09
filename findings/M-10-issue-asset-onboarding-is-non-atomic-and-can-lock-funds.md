@@ -6,7 +6,7 @@
 Splitting asset onboarding from decimals and oracle setup will cause a fund-lock window for users, as an admin will enable deposits before valuation dependencies are fully configured.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/entry_points/admin/asset.move` onboarding is separate from decimals registration in `sui-move-contract/contracts/protocol/sources/entry_points/admin/decimal.move`, while value-dependent user paths rely on those dependencies being present.
+In [asset.move#L34-L58](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/admin/asset.move#L34-L58), asset onboarding is separate from [decimal.move#L19-L31](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/admin/decimal.move#L19-L31) and oracle setup, while value-dependent user paths assume those dependencies already exist.
 
 ## Internal Pre-conditions
 1. An asset is onboarded before its decimals and oracle dependencies are fully configured.

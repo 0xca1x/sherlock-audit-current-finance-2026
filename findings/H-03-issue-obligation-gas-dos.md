@@ -6,7 +6,7 @@
 Linearly scanning every debt asset and collateral asset in core obligation paths will cause borrow, withdraw, and liquidation DoS for users and liquidators, as an attacker will create large multi-asset obligations that push safety-critical paths past practical gas limits.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/internal/market/market.move:1086`, `sui-move-contract/contracts/protocol/sources/internal/market/market.move:1170`, and `sui-move-contract/contracts/protocol/sources/internal/market/market.move:1252`, the protocol linearly iterates over obligation debt and deposit type vectors instead of bounding or paging the work.
+In [market.move#L1086](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1086), [market.move#L1170](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1170), and [market.move#L1252](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1252), the protocol linearly iterates over obligation debt and deposit type vectors instead of bounding or paging the work.
 
 ## Internal Pre-conditions
 1. A single obligation can accumulate many debt and collateral asset types.

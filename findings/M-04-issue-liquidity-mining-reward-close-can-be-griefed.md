@@ -6,7 +6,7 @@
 Leaving reward-manager closure dependent on state that can remain blocked will cause reward-close griefing for the protocol, as an attacker will keep cleanup from completing after the economic position is otherwise finished.
 
 ## Root Cause
-The reward close path in `sui-move-contract/contracts/protocol/sources/internal/liquidity/reward_manager.move` and the related liquidity-mining entry points allows admin close to depend on obligation reward-manager state that can remain present after the economic position is finished, enabling a griefing window.
+In [reward_manager.move#L106-L130](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/liquidity/reward_manager.move#L106-L130), closing a pool reward depends on `num_obligation_reward_managers == 0`, while [reward_manager.move#L196-L208](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/liquidity/reward_manager.move#L196-L208) and [reward_manager.move#L244-L258](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/liquidity/reward_manager.move#L244-L258) allow blocking reward-manager state to remain attached after the economic position is finished.
 
 ## Internal Pre-conditions
 1. A position participates in liquidity mining rewards.

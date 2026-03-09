@@ -6,7 +6,7 @@
 Making the first referral binding permanent will cause referral attribution hijacking for users, as a whitelisted integrator will inject its own code during the first eligible transaction and capture all future referral attribution.
 
 ## Root Cause
-The referral system permanently records the first binding and does not allow later correction, while a whitelisted integrator can control that first binding context.
+In [flash_loan.move#L120](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/lending/flash_loan.move#L120), a whitelisted integrator controls the referral code used during flash-loan repayment, while [referral.move#L211-L227](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/referral.move#L211-L227) permanently records the first binding without later correction.
 
 ## Internal Pre-conditions
 1. The user has not yet been bound to any referral code.

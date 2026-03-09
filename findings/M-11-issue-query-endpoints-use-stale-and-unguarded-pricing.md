@@ -6,7 +6,7 @@
 Using unguarded prices and stale debt views in query endpoints will cause off-chain action on non-executable state for users and liquidators, as bots and frontends will read values that do not match checked execution paths or refreshed debt.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/entry_points/query/market_query.move:113` and `sui-move-contract/contracts/protocol/sources/entry_points/query/obligation_query.move:48`, query endpoints use raw price accessors instead of `get_price_with_check()`, and in `sui-move-contract/contracts/protocol/sources/entry_points/query/market_query.move:71` total debt is not refreshed to the current borrow index.
+In [market_query.move#L113](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/query/market_query.move#L113) and [obligation_query.move#L48](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/query/obligation_query.move#L48), query endpoints use raw price accessors instead of `get_price_with_check()`, and in [market_query.move#L71](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/query/market_query.move#L71) total debt is not refreshed to the current borrow index.
 
 ## Internal Pre-conditions
 1. Query endpoints are used by bots or frontends as actionable state.

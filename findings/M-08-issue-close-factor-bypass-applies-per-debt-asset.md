@@ -6,7 +6,7 @@
 Applying the close-factor bypass per debt asset instead of per obligation will cause close-factor bypass for the protocol, as a borrower will split one economic debt across multiple small debt assets that each qualify for bypass.
 
 ## Root Cause
-The close-factor bypass threshold is evaluated per debt asset instead of per obligation, so the implementation can be satisfied multiple times across a split debt structure.
+In [market.move#L996-L1008](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L996-L1008), the close-factor bypass threshold is evaluated per debt asset instead of per obligation, so the implementation can be satisfied multiple times across a split debt structure.
 
 ## Internal Pre-conditions
 1. An obligation can hold multiple debt asset entries.

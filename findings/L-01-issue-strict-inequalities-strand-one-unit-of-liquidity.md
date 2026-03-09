@@ -6,7 +6,7 @@
 Using strict reserve-boundary inequalities will cause one unit of stranded liquidity for reserve users, as a caller will be unable to borrow or flash-loan an amount exactly equal to available cash.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/internal/market/reserve.move:181` normal borrow uses a strict `>` comparison, and in `sui-move-contract/contracts/protocol/sources/internal/market/reserve.move:230` flash loan uses a strict `<` comparison.
+In [reserve.move#L181](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/reserve.move#L181) normal borrow uses a strict `>` comparison, and in [reserve.move#L230](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/reserve.move#L230) flash loan uses a strict `<` comparison.
 
 ## Internal Pre-conditions
 1. A reserve has exactly `amount` or `amount + 1` units of available cash.

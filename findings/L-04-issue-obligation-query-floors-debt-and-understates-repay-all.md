@@ -6,7 +6,7 @@
 Flooring debt in `obligation_query` will cause under-repayment for users, as an integration will treat the floored query value as a repay-all amount and leave residual debt behind.
 
 ## Root Cause
-The query path rounds debt down instead of exposing a ceil or exact repay-all amount, so off-chain callers can underestimate what must actually be repaid.
+In [obligation_query.move#L62-L70](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/query/obligation_query.move#L62-L70), the query path floors current debt instead of exposing a ceil or exact repay-all amount, so off-chain callers can underestimate what must actually be repaid.
 
 ## Internal Pre-conditions
 1. Debt has accrued interest beyond an integer minimal unit.

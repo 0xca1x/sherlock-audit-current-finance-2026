@@ -6,7 +6,7 @@
 Blocking repay together with borrow and withdraw in circuit-break mode will cause trapped risk for borrowers, as users will be unable to deleverage while the market remains paused.
 
 ## Root Cause
-The circuit-break implementation disables repay alongside risk-increasing actions instead of preserving repay as a recovery action.
+In [repay.move#L44](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/lending/repay.move#L44), repay uses the same circuit-break gate as risk-increasing actions, so emergency mode blocks deleveraging together with borrow and withdraw.
 
 ## Internal Pre-conditions
 1. Circuit break is active for the affected market.

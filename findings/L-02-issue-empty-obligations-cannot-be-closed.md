@@ -6,7 +6,7 @@
 Omitting a close path for empty obligations will cause permanent state bloat for the protocol, as users will leave obligation objects stored after all debt and collateral have been removed.
 
 ## Root Cause
-The protocol creates obligations but does not expose a matching lifecycle path to destroy or recycle an obligation once it becomes economically empty.
+In [enter_market.move#L31-L69](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/lending/enter_market.move#L31-L69), the protocol creates obligations, while [market.move#L237-L242](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L237-L242) keeps them stored without any matching close or recycle path once they become economically empty.
 
 ## Internal Pre-conditions
 1. A user has created an obligation and later repays all debt and withdraws all collateral.

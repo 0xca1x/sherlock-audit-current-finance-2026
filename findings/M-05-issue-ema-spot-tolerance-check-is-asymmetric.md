@@ -6,7 +6,7 @@
 Dividing the EMA/spot difference by spot in both directions will cause asymmetric oracle acceptance for the protocol, as an attacker will benefit from one divergence direction being treated more leniently than the other.
 
 ## Root Cause
-The tolerance logic in the protocol’s oracle check path applies the EMA/spot guard asymmetrically, so equivalent upward and downward deviations are not treated the same way.
+In [user.move#L41-L58](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/x_oracle/sources/entry_points/user.move#L41-L58), the EMA/spot tolerance check divides divergence by spot in both directions, so equivalent upward and downward deviations are not treated symmetrically.
 
 ## Internal Pre-conditions
 1. The protocol uses the asymmetric EMA/spot tolerance check in an execution-critical path.

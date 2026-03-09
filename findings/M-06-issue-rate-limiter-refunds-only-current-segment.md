@@ -6,7 +6,7 @@
 Refunding outflow only into the current limiter segment will cause false quota exhaustion for borrowers, as a repayer will return liquidity in a later segment without clearing the segment that recorded the original outflow.
 
 ## Root Cause
-The rate limiter logic in `sui-move-contract/contracts/protocol/sources/internal/market/limiter.move` only credits refunds back into the current segment instead of the segments where the original outflow was recorded.
+In [limiter.move#L100-L116](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/limiter.move#L100-L116), refunds only credit the current limiter segment instead of the segment where the original outflow was recorded.
 
 ## Internal Pre-conditions
 1. A limiter tracks usage across rolling segments.

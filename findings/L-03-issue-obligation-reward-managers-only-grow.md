@@ -6,7 +6,7 @@
 Never removing obsolete reward-manager entries will cause long-term state bloat for the protocol, as obligation reward-manager vectors will keep historical entries after they stop carrying economic meaning.
 
 ## Root Cause
-The reward-manager attachment model adds managers over time but does not remove inactive or obsolete ones once their economic role is finished.
+In [reward_manager.move#L196-L208](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/liquidity/reward_manager.move#L196-L208), obligation reward-manager entries are attached, but there is no symmetric removal path for obsolete entries after their economic role is finished.
 
 ## Internal Pre-conditions
 1. A user participates in multiple reward programs over time.

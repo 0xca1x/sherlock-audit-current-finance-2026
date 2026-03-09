@@ -6,7 +6,7 @@
 Counting flash-loan notional as referral deposit qualification will cause unbacked referral eligibility for the protocol, as an attacker will route repayment through `repay_flash_loan_increase_referral_qualification()` and accumulate `loan.loan_amount()` as qualifying deposit volume without supplying matching net deposits.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/entry_points/lending/flash_loan.move:119` `track_referral()` uses `loan.loan_amount()` as the qualification input, and in `sui-move-contract/contracts/protocol/sources/internal/referral.move:101` `increase_usd_qualification()` only accumulates USD value without distinguishing flash liquidity from net deposits.
+In [flash_loan.move#L119](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/lending/flash_loan.move#L119) `track_referral()` uses `loan.loan_amount()` as the qualification input, and in [referral.move#L101](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/referral.move#L101) `increase_usd_qualification()` only accumulates USD value without distinguishing flash liquidity from net deposits.
 
 ## Internal Pre-conditions
 1. Protocol flash loan entry is enabled for at least one whitelisted caller.

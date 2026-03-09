@@ -6,7 +6,7 @@
 Treating whitelist authorization as capability-holder based instead of package-bound will cause permission expansion for the protocol, as any holder of the capability will invoke sensitive entry points outside the originally trusted package context.
 
 ## Root Cause
-The whitelist design checks possession of the capability rather than binding the authorization to a specific package identity or immutable caller context.
+In [app.move#L147-L158](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/app.move#L147-L158), whitelist authorization checks possession of `PackageCallerCap` rather than binding permission to a specific package identity or immutable caller context.
 
 ## Internal Pre-conditions
 1. A capability exists that unlocks the protected entry point.

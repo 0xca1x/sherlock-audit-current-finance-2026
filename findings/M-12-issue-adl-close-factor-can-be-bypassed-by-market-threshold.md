@@ -6,7 +6,7 @@
 Letting the market-wide small-debt bypass override ADL close-factor intent will cause ADL close-factor bypass for borrowers, as a liquidator will fully process debt below `close_factor_bypass_min_value` even when ADL configured a stricter close factor.
 
 ## Root Cause
-The ADL path and the market-level close-factor bypass interact such that the bypass threshold is evaluated before the ADL-specific close-factor intent is preserved.
+In [market.move#L1005-L1006](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1005-L1006), the market-wide small-debt bypass is evaluated before ADL-specific close-factor intent is preserved, so ADL inherits the looser threshold.
 
 ## Internal Pre-conditions
 1. ADL is enabled for the market.

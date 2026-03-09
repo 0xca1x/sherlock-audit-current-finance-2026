@@ -6,7 +6,7 @@
 Using unchecked spot prices in liquidation seizure will cause excess collateral loss for borrowers, as a liquidator will wait for an EMA/spot divergence window and trigger liquidation while `liquidate_calculate_seize_ctokens()` uses `get_spot_price()` instead of the guarded pricing path.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/internal/market/market.move:1045` and `sui-move-contract/contracts/protocol/sources/internal/market/market.move:1046` liquidation seizure uses `get_spot_price()`, while normal risk checks in `sui-move-contract/contracts/protocol/sources/internal/market/market.move:1197` and `sui-move-contract/contracts/protocol/sources/internal/market/market.move:1283` use `get_price_with_check()`.
+In [market.move#L1045](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1045) and [market.move#L1046](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1046) liquidation seizure uses `get_spot_price()`, while normal risk checks in [market.move#L1197](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1197) and [market.move#L1283](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1283) use `get_price_with_check()`.
 
 ## Internal Pre-conditions
 1. The target obligation is close to or inside the liquidation boundary.

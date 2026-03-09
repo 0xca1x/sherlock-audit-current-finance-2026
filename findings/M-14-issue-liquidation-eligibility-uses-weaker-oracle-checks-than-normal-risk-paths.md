@@ -6,7 +6,7 @@
 Using weaker oracle checks for liquidation eligibility than for normal risk paths will cause liquidation under lower-quality price conditions for users, as a liquidator will act in conditions where normal operations would already be blocked.
 
 ## Root Cause
-Liquidation eligibility uses a weaker oracle check than the checked-price logic used by borrow and withdraw risk paths, so the protocol splits its oracle safety policy across execution modes.
+In [market.move#L998](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L998), liquidation eligibility uses a weaker oracle check than the checked-price logic used by [market.move#L1198-L1208](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L1198-L1208) for borrow and withdraw risk paths.
 
 ## Internal Pre-conditions
 1. A position is close to the liquidation boundary.

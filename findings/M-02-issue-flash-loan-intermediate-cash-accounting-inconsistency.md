@@ -6,7 +6,7 @@
 Failing to decrement reserve cash during flash-loan issuance will cause intermediate accounting inconsistency for the protocol, as a caller will execute additional PTB logic while `underlying_balance` and `cash` disagree.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/internal/market/reserve.move:225` through `sui-move-contract/contracts/protocol/sources/internal/market/reserve.move:242`, `borrow_flash_loan()` splits coins out of the balance but does not decrement `self.cash` until later repayment handling.
+In [reserve.move#L225](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/reserve.move#L225) through [reserve.move#L242](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/reserve.move#L242), `borrow_flash_loan()` splits coins out of the balance but does not decrement `self.cash` until later repayment handling.
 
 ## Internal Pre-conditions
 1. Flash loans are allowed for the reserve.

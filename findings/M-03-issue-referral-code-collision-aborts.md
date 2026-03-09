@@ -6,7 +6,7 @@
 Generating a referral code with a single uniqueness attempt will cause referral-code creation failures for users, as a collision will immediately abort instead of retrying with another candidate.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/internal/referral.move:168` the implementation generates a code once and aborts on collision, even though the comment suggests it should continue until uniqueness is reached.
+In [referral.move#L168](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/referral.move#L168) the implementation generates a code once and aborts on collision, even though the comment suggests it should continue until uniqueness is reached.
 
 ## Internal Pre-conditions
 1. The referral code space can contain existing values.

@@ -6,7 +6,7 @@
 Allowing decimals above 18 will cause core-path aborts for users, as an admin will list an asset whose valuation and liquidation math exceeds the protocol's decimal assumptions.
 
 ## Root Cause
-The protocol accepts decimals configuration without enforcing an upper bound compatible with its math assumptions, so assets registered above 18 decimals break downstream normalization and valuation logic.
+In [coin_decimals_registry.move#L27-L37](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/coin_decimals_registry.move#L27-L37), decimals are accepted without an upper bound, while [value.move#L11-L13](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/value.move#L11-L13) assumes decimal normalization compatible with values at or below eighteen decimals.
 
 ## Internal Pre-conditions
 1. An asset is registered with `decimals > 18`.

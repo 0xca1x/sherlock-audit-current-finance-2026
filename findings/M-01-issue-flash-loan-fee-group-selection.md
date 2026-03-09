@@ -6,7 +6,7 @@
 Letting callers supply `emode_group` for flash-loan pricing will cause flash-loan fee underpayment for the protocol, as a whitelisted integrator will choose the cheapest configured group for the same asset.
 
 ## Root Cause
-In `sui-move-contract/contracts/protocol/sources/entry_points/lending/flash_loan.move:126` the entry accepts `emode_group` directly, and in `sui-move-contract/contracts/protocol/sources/internal/market/market.move:810` the fee is read from `borrow_emode_group(emode_group)` instead of a unique asset-level fee source.
+In [flash_loan.move#L126](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/entry_points/lending/flash_loan.move#L126) the entry accepts `emode_group` directly, and in [market.move#L810](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/market.move#L810) the fee is read from `borrow_emode_group(emode_group)` instead of a unique asset-level fee source.
 
 ## Internal Pre-conditions
 1. The same asset is listed in multiple emode groups with different flash loan fees.

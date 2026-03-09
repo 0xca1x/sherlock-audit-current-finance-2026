@@ -6,7 +6,7 @@
 Rebuilding emode limiters on parameter updates will cause live usage resets for the market, as an operator will update limiter configuration and clear rolling usage that should still constrain outflow.
 
 ## Root Cause
-The limiter update path reconstructs the limiter state instead of preserving in-flight usage, so parameter maintenance also resets the current rolling quota.
+In [emode.move#L206-L218](https://github.com/sherlock-audit/2026-03-currentsui-contest-march-2026-0xca1x/blob/main/sui-move-contract/contracts/protocol/sources/internal/market/emode.move#L206-L218), updating limiter parameters reconstructs limiter state instead of preserving live usage, so parameter maintenance also resets the current rolling quota.
 
 ## Internal Pre-conditions
 1. An emode limiter already has significant current usage.
