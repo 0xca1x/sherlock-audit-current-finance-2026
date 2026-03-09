@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m04
+Running Move unit tests
+[ PASS    ] m04::m04_poc::claim_then_close_works
+[ PASS    ] m04::m04_poc::exited_obligation_still_blocks_reward_close
+Test result: OK. Total tests: 2; passed: 2; failed: 0

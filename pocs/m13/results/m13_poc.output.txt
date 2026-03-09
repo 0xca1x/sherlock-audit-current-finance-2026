@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m13
+Running Move unit tests
+[ PASS    ] m13::m13_poc::first_integrator_can_permanently_hijack_referral_binding
+[ PASS    ] m13::m13_poc::later_calls_without_referral_still_reuse_hijacked_code
+Test result: OK. Total tests: 2; passed: 2; failed: 0

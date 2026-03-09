@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m03
+Running Move unit tests
+[ PASS    ] m03::m03_poc::collision_aborts_instead_of_retrying
+[ PASS    ] m03::m03_poc::unique_candidate_works
+Test result: OK. Total tests: 2; passed: 2; failed: 0

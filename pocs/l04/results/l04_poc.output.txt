@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING l04
+Running Move unit tests
+[ PASS    ] l04::l04_poc::exact_integer_debt_has_no_gap
+[ PASS    ] l04::l04_poc::query_floor_can_understate_repay_all_amount
+Test result: OK. Total tests: 2; passed: 2; failed: 0

@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m16
+Running Move unit tests
+[ PASS    ] m16::m16_poc::circuit_break_blocks_repay_path
+[ PASS    ] m16::m16_poc::normal_market_allows_repay_path
+Test result: OK. Total tests: 2; passed: 2; failed: 0

@@ -1,0 +1,9 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING l01
+Running Move unit tests
+[ PASS    ] l01::l01_poc::cannot_borrow_exactly_all_available_cash
+[ PASS    ] l01::l01_poc::cannot_flash_loan_exactly_all_cash
+[ PASS    ] l01::l01_poc::one_unit_less_still_works
+Test result: OK. Total tests: 3; passed: 3; failed: 0

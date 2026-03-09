@@ -1,0 +1,7 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING l02
+Running Move unit tests
+[ PASS    ] l02::l02_poc::empty_obligation_still_has_no_close_path
+Test result: OK. Total tests: 1; passed: 1; failed: 0

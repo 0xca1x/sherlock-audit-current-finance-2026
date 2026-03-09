@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m12
+Running Move unit tests
+[ PASS    ] m12::m12_poc::larger_debt_obeys_adl_close_factor
+[ PASS    ] m12::m12_poc::small_debt_bypasses_adl_close_factor
+Test result: OK. Total tests: 2; passed: 2; failed: 0

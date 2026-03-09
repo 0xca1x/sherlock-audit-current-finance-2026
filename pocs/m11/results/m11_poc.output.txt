@@ -1,0 +1,9 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m11
+Running Move unit tests
+[ PASS    ] m11::m11_poc::checked_execution_rejects_same_divergent_price
+[ PASS    ] m11::m11_poc::query_path_returns_price_without_guard
+[ PASS    ] m11::m11_poc::query_total_debt_can_understate_refreshed_debt
+Test result: OK. Total tests: 3; passed: 3; failed: 0

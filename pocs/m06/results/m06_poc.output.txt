@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m06
+Running Move unit tests
+[ PASS    ] m06::m06_poc::repay_in_later_segment_does_not_release_prior_borrow_usage
+[ PASS    ] m06::m06_poc::stuck_usage_blocks_new_borrow_even_after_full_repay
+Test result: OK. Total tests: 2; passed: 2; failed: 0

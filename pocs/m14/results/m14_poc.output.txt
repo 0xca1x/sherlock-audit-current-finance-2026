@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m14
+Running Move unit tests
+[ PASS    ] m14::m14_poc::checked_path_rejects_large_ema_spot_divergence
+[ PASS    ] m14::m14_poc::liquidation_path_can_flag_position_unsafe_even_when_spot_view_has_recovered
+Test result: OK. Total tests: 2; passed: 2; failed: 0

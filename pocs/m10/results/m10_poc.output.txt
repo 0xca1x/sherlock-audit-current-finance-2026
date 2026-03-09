@@ -1,0 +1,9 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m10
+Running Move unit tests
+[ PASS    ] m10::m10_poc::deposit_can_happen_before_dependencies_are_ready
+[ PASS    ] m10::m10_poc::withdraw_aborts_until_decimals_and_oracle_are_ready
+[ PASS    ] m10::m10_poc::withdraw_works_after_dependencies_are_ready
+Test result: OK. Total tests: 3; passed: 3; failed: 0

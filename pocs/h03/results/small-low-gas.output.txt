@@ -1,0 +1,7 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING h03
+Running Move unit tests
+[ PASS    ] h03::h03_poc::small_obligation_scan_works
+Test result: OK. Total tests: 1; passed: 1; failed: 0

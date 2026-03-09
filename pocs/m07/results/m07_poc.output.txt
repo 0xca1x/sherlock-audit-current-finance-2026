@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m07
+Running Move unit tests
+[ PASS    ] m07::m07_poc::decimals_above_18_abort_core_math
+[ PASS    ] m07::m07_poc::decimals_up_to_18_work
+Test result: OK. Total tests: 2; passed: 2; failed: 0

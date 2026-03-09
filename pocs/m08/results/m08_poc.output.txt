@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m08
+Running Move unit tests
+[ PASS    ] m08::m08_poc::per_asset_bypass_allows_full_liquidation_of_split_debts
+[ PASS    ] m08::m08_poc::unsplit_debt_would_have_been_close_factor_limited
+Test result: OK. Total tests: 2; passed: 2; failed: 0

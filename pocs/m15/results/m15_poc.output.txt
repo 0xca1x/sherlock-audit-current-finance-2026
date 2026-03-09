@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m15
+Running Move unit tests
+[ PASS    ] m15::m15_poc::replacing_limiter_resets_usage_even_if_limit_is_unchanged
+[ PASS    ] m15::m15_poc::without_reset_same_extra_outflow_would_fail
+Test result: OK. Total tests: 2; passed: 2; failed: 0

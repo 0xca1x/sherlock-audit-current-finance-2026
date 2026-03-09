@@ -1,0 +1,12 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Pyth
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY TestCoin
+INCLUDING DEPENDENCY Wormhole
+INCLUDING DEPENDENCY math
+INCLUDING DEPENDENCY x_oracle
+BUILDING protocol
+Running Move unit tests
+[ PASS    ] protocol::liquidity_mining_reward_manager::test_pool_reward_manager_cancel_and_close
+[ PASS    ] protocol::liquidity_mining_reward_manager::test_pool_reward_manager_cancel_and_close_regression
+Test result: OK. Total tests: 2; passed: 2; failed: 0

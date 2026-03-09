@@ -1,0 +1,11 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Pyth
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY TestCoin
+INCLUDING DEPENDENCY Wormhole
+INCLUDING DEPENDENCY math
+INCLUDING DEPENDENCY x_oracle
+BUILDING protocol
+Running Move unit tests
+[ PASS    ] protocol::emode_test::test_flash_loan_fee_different_across_groups
+Test result: OK. Total tests: 1; passed: 1; failed: 0

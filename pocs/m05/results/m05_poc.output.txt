@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m05
+Running Move unit tests
+[ PASS    ] m05::m05_poc::downside_spot_deviation_is_stricter
+[ PASS    ] m05::m05_poc::upside_spot_deviation_can_slip_past_nominal_tolerance
+Test result: OK. Total tests: 2; passed: 2; failed: 0

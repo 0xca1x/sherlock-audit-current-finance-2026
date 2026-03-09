@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m09
+Running Move unit tests
+[ PASS    ] m09::m09_poc::transferred_cap_retains_permission
+[ PASS    ] m09::m09_poc::unlisted_cap_fails_even_if_call_context_would_match
+Test result: OK. Total tests: 2; passed: 2; failed: 0

@@ -1,0 +1,7 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING l03
+Running Move unit tests
+[ PASS    ] l03::l03_poc::reward_manager_entry_persists_even_when_empty
+Test result: OK. Total tests: 1; passed: 1; failed: 0

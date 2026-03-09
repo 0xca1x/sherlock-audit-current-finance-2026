@@ -1,0 +1,11 @@
+Repay amount                : 100.00000000
+Liquidation incentive       : 5.0000%
+Debt price                  : $1.00000000
+Collateral EMA price        : $1000.00000000
+Collateral spot price       : $600.00000000
+Exchange rate               : 1.00000000
+
+Seize using EMA collateral  : 0.105000000000 cTokens
+Seize using spot collateral : 0.175000000000 cTokens
+Extra cTokens seized        : 0.070000000000
+Relative increase           : 66.666667%

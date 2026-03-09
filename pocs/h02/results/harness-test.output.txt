@@ -1,0 +1,8 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING h02_harness
+Running Move unit tests
+[ PASS    ] h02_harness::h02_poc::checked_price_rejects_large_ema_spot_diff
+[ PASS    ] h02_harness::h02_poc::spot_path_seizes_more_than_checked_path
+Test result: OK. Total tests: 2; passed: 2; failed: 0

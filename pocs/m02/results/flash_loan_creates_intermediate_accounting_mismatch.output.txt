@@ -1,0 +1,7 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+INCLUDING DEPENDENCY math
+BUILDING m02
+Running Move unit tests
+[ PASS    ] m02::m02_poc::flash_loan_creates_intermediate_accounting_mismatch
+Test result: OK. Total tests: 1; passed: 1; failed: 0

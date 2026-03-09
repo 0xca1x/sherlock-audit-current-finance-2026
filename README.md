@@ -1,6 +1,7 @@
 # Sherlock Audit: Current Finance (March 2026)
 
 This repository is my personal audit workspace for the **Current Finance** contest on [Sherlock](https://sherlock.xyz/).
+It is maintained by **Callum** ([`@0xca1x`](https://github.com/0xca1x)).
 It is not the target protocol repository itself. The actual target codebase under review is stored in `target_repo/` as a submodule snapshot, while this root repository stores my audit notes, PoCs, and finding writeups.
 
 ## Contest Overview
@@ -66,5 +67,15 @@ All source links inside findings and PoCs point into that directory tree.
 - Each finding has both an `issue` version and an `analysis` version
 - Relative links are aligned to this workspace layout
 
+## Author
+- **Name:** Callum
+- **GitHub:** [`@0xca1x`](https://github.com/0xca1x)
+- **X / Twitter:** [`@0xca1x`](https://x.com/0xca1x)
+
 ## Contest Privacy
 This workspace should remain private during the contest and judging period to stay aligned with Sherlock contest rules. It can be made public after the official reporting process is complete.
+
+## License
+This workspace is released under the [MIT License](./LICENSE) for the original materials contained in this repository, including notes, PoCs, and finding writeups.
+
+The `target_repo/` submodule is third-party source code and remains subject to its own upstream license and contest terms.
