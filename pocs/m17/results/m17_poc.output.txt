@@ -1,0 +1,9 @@
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+BUILDING m17
+Running Move unit tests
+[ PASS    ] m17::m17_poc::five_second_old_price_is_still_accepted_by_protocol
+[ PASS    ] m17::m17_poc::six_second_old_price_is_valid_for_pyth_but_stale_for_protocol
+[ PASS    ] m17::m17_poc::stale_price_blocks_borrow_and_withdraw_paths
+[ PASS    ] m17::m17_poc::stale_price_blocks_liquidation_and_query_paths
+Test result: OK. Total tests: 4; passed: 4; failed: 0

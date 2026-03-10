@@ -7,8 +7,8 @@ File variants:
 - `*-analysis.md`: extended analyst writeups with fuller validation narrative
 
 Current count:
-- `24` issue writeups
-- `24` analysis writeups
+- `25` issue writeups
+- `25` analysis writeups
 
 ## High
 - `H-01-flash-loan-referral-qualification-bypass`
@@ -70,6 +70,9 @@ Current count:
 - `M-16-circuit-break-blocks-repay-and-traps-borrowers`
   issue: [M-16-issue-circuit-break-blocks-repay-and-traps-borrowers.md](./M-16-issue-circuit-break-blocks-repay-and-traps-borrowers.md)
   analysis: [M-16-analysis-circuit-break-blocks-repay-and-traps-borrowers.md](./M-16-analysis-circuit-break-blocks-repay-and-traps-borrowers.md)
+- `M-17-default-oracle-freshness-window-is-too-narrow`
+  issue: [M-17-issue-default-oracle-freshness-window-is-too-narrow.md](./M-17-issue-default-oracle-freshness-window-is-too-narrow.md)
+  analysis: [M-17-analysis-default-oracle-freshness-window-is-too-narrow.md](./M-17-analysis-default-oracle-freshness-window-is-too-narrow.md)
 
 ## Low
 - `L-01-strict-inequalities-strand-one-unit-of-liquidity`

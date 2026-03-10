@@ -1,0 +1,6 @@
+[package]
+name = "m17"
+edition = "2024.beta"
+
+[addresses]
+m17 = "0x0"
